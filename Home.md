@@ -1,0 +1,33 @@
+### Table of Contents
+- [Overview](#overview)
+- [Acknowledgements](#acknowledgements)
+- [Download](#download)
+- [Getting started](#getting-started)
+
+# Overview
+The **Imperial Commander Editor (ICE)** enables you to create your own missions for use with the app **Imperial Commander** for *Star Wars: Imperial Assault* by Fantasy Flight Games. **Imperial Commander** is an app that, similar to the official app *Legends of the Alliance*, allows you to play fully cooperative or solo missions in Imperial Assault. The app takes over the role of a kind of “Game Master”. It tells you where to place tiles, it displays events, it controls the Imperial figures and generally tells the story of the mission.
+# Acknowledgements
+Full credit goes to Fantasy Flight Games for *Imperial Assault* and the *Legends of the Alliance* app, especially to Tony Fanchi, Todd Michlitsch, Brandon Perdue, Jason Walden, Adam Baker and Molly Glover for designing, developing, producing and editing the *Legends of the Alliance app*.
+
+Thank you for everything, people – you are awesome.
+
+Star Wars, the Star Wars logo, and all other logos, characters, artwork, stories, information, names, and other elements associated with it are the sole and exclusive property of Lucasfilm Limited. *Star Wars: Imperial Assault* and its expansions are © Fantasy Flight Publishing.
+
+**Imperial Commander** and **Imperial Commander Editor** are non-profit projects, available free of charge. It is in no way affiliated with or endorsed by Lucasfilm Limited, Disney, Fantasy Flight Games or any of their subsidiaries, employees, or associates.
+
+Original concept by [Noldorion](https://github.com/Noldorion). Realization, implementation, coding and design by **GlowPuff**.
+# Download
+Visit the following webpage:
+
+<https://github.com/GlowPuff/ICEditor/releases/latest>
+
+There, click on **Assets** under the most recent release and download the file **IC.Editor.zip**. Just extract it to any folder and run **Imperial Commander Editor.exe** to start the editor.
+# Getting started
+To make the most out of ICE, you need to be familiar with both *Imperial Assault* and the usual IA mission structure. If you are not, it is highly recommended you go and play the game first, for example using the official *Legends of the Alliance* app. It’s a lot of fun!
+
+This documentation assumes that you are familiar with the game. 
+
+1. **General Concepts:** First, familiarize yourself with the general concepts of ICE, found on this page.
+1. **Workflow:** Next, take a look at the steps of the general workflow, found on this page.
+1. **Tutorial:** You can find a video tutorial here and a written tutorial here. These will guide you through creating a basic mission based on the core game mission “Aftermath”, step by step.
+1. **Dive deeper:** Once you’ve gotten the hang of it, visit the various other sites in this wiki to find out what else ICE can do.
