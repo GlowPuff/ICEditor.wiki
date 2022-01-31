@@ -29,5 +29,5 @@ This documentation assumes that you are familiar with the game.
 
 1. **General Concepts:** First, familiarize yourself with the general concepts of ICE, found on [this page](https://github.com/GlowPuff/ICEditor/wiki/1.-General-Concepts).
 1. **Workflow:** Next, take a look at the steps of the general workflow, found on [this page](https://github.com/GlowPuff/ICEditor/wiki/2.-Workflow).
-1. **Tutorial:** You can find a video tutorial here and a written tutorial here. These will guide you through creating a basic mission based on the core game mission “Aftermath”, step by step.
+1. **Tutorial:** You can find a video tutorial here and a written tutorial [here](https://github.com/GlowPuff/ICEditor/wiki/A1.-Tutorial:-Aftermath---Part-1). These will guide you through creating a basic mission based on the core game mission “Aftermath”, step by step.
 1. **Dive deeper:** Once you’ve gotten the hang of it, visit the various other sites in this wiki to find out what else ICE can do.
