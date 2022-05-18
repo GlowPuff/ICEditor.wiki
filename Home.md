@@ -21,7 +21,8 @@ Visit the following webpage:
 
 <https://github.com/GlowPuff/ICEditor/releases/latest>
 
-There, click on **Assets** under the most recent release and download the file **IC.Editor.zip**. Just extract it to any folder and run **Imperial Commander Editor.exe** to start the editor.
+There, click on **Assets** under the most recent release and download the file **ICEditor.zip**. Just extract it to any folder and run **Imperial Commander Editor.exe** to start the editor.
+
 # Getting started
 To make the most out of ICE, you need to be familiar with both *Imperial Assault* and the usual IA mission structure. If you are not, it is highly recommended you go and play the game first, for example using the official *Legends of the Alliance* app. It’s a lot of fun!
 
