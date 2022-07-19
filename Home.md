@@ -33,6 +33,9 @@ This documentation assumes that you are familiar with the game.
 1. **Tutorial:** You can find a video tutorial here and a written tutorial [here](https://github.com/GlowPuff/ICEditor/wiki/A1.-Tutorial:-Aftermath---Part-1). These will guide you through creating a basic mission based on the core game mission “Aftermath”, step by step.
 1. **Dive deeper:** Once you’ve gotten the hang of it, visit the various other sites in this wiki to find out what else ICE can do.
 
+# Custom Mission Folder
+The app **Imperial Commander** and the **Imperial Commander Editor** create a folder for custom missions when used. This folder is simply called **ImperialCommander** and is located in your personal documents folder. For example, in Windows the default location is **C:\Users\(User Name)\Documents\ImperialCommander**. **Imperial Commander** only recognizes custom missions in that folder, but also supports a sub-folder structure, so you can sort custom missions into any sub-folders.
+
 # Sharing Custom Missions
 The official missions are directly implemented in the app. Custom-made missions can be dropped in the Imperial Commander Google Drive:
 
