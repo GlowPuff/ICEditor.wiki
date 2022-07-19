@@ -32,3 +32,10 @@ This documentation assumes that you are familiar with the game.
 1. **Workflow:** Next, take a look at the steps of the general workflow, found on [this page](https://github.com/GlowPuff/ICEditor/wiki/2.-Workflow).
 1. **Tutorial:** You can find a video tutorial here and a written tutorial [here](https://github.com/GlowPuff/ICEditor/wiki/A1.-Tutorial:-Aftermath---Part-1). These will guide you through creating a basic mission based on the core game mission “Aftermath”, step by step.
 1. **Dive deeper:** Once you’ve gotten the hang of it, visit the various other sites in this wiki to find out what else ICE can do.
+
+# Sharing Custom Missions
+The official missions are directly implemented in the app. Custom-made missions can be dropped in the Imperial Commander Google Drive:
+
+[Imperial Commander 2 Google Drive](https://drive.google.com/drive/folders/1TpJqtuY-zOL1hMSDbz6ZxengdB6hOKef?usp=sharing)
+
+Here you can also download the official mission JSONs in case you want to tinker with them, any official missions done but not yet implemented in the app, and modification of missions like Calhanol's [No Defeat Timer](https://boardgamegeek.com/thread/2901586/no-defeat-timer-variant-missions-imperial-commande) mod that eliminates the round limit. You can also find an empty template for a custom mission in that folder.
