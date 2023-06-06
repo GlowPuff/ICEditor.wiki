@@ -36,12 +36,7 @@ This documentation assumes that you are familiar with the game.
 1. **Tutorial:** You can find a video tutorial here and a written tutorial [here](https://github.com/GlowPuff/ICEditor/wiki/A1.-Tutorial:-Aftermath---Part-1). These will guide you through creating a basic mission based on the core game mission “Aftermath”, step by step.
 1. **Dive deeper:** Once you’ve gotten the hang of it, visit the various other sites in this wiki to find out what else ICE can do.
 
-# Custom Mission Folder
-The app **Imperial Commander** and the **Imperial Commander Editor** create a folder for custom missions when used. This folder is simply called **ImperialCommander** and is located in your personal documents folder. For example, in Windows the default location is **C:\Users\(User Name)\Documents\ImperialCommander**. **Imperial Commander** only recognizes custom missions in that folder, but also supports a sub-folder structure, so you can sort custom missions into any sub-folders.
+# Sharing and Importing Custom Content
+You can find details about how to share and import custom content here:
 
-# Sharing Custom Missions
-The official missions are directly implemented in the app. Custom-made missions can be dropped in the Imperial Commander Google Drive:
-
-[Imperial Commander 2 Google Drive](https://drive.google.com/drive/folders/1TpJqtuY-zOL1hMSDbz6ZxengdB6hOKef?usp=sharing)
-
-Here you can also download the official mission JSONs in case you want to tinker with them, any official missions done but not yet implemented in the app, and modification of missions like Calhanol's [No Defeat Timer](https://boardgamegeek.com/thread/2901586/no-defeat-timer-variant-missions-imperial-commande) mod that eliminates the round limit. You can also find an empty template for a custom mission in that folder.
+[Imperial Commander 2 Wiki](https://github.com/GlowPuff/ImperialCommander2/wiki/0.-Getting-Started-and-Basic-Settings#importing-custom-game-elements)
