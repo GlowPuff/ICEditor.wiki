@@ -1,3 +1,6 @@
+## Warning: Documentation for an upcoming version (June 2023)
+This documentation is currently being updated to an upcoming version which will be released in the next few weeks. Until the release, the download version might differ slightly from the documentation while we update it.
+
 ### Table of Contents
 - [Overview](#overview)
 - [Acknowledgements](#acknowledgements)
