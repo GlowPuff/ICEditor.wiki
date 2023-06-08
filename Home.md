@@ -1,6 +1,3 @@
-## Warning: Documentation for an upcoming version (June 2023)
-This documentation is currently being updated to an upcoming version which will be released in the next few weeks. Until the release, the download version might differ slightly from the documentation while we update it.
-
 # Overview
 The **Imperial Commander Editor (ICE)** enables you to create your own missions, campaigns, and groups for use with the app **Imperial Commander** for *Star Wars: Imperial Assault* by Fantasy Flight Games. **Imperial Commander** is an app that, similar to the official app *Legends of the Alliance*, allows you to play fully cooperative or solo missions in Imperial Assault. The app takes over the role of a kind of “Game Master”. It tells you where to place tiles, it displays events, it controls the Imperial figures and generally tells the story of the mission.
 # Acknowledgements
